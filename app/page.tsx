@@ -5,36 +5,12 @@ const PHONE_HREF = "tel:+13525935922";
 const ADDR = "7050 Broad St, Brooksville, FL 34601";
 
 const services = [
-  {
-    n: "01",
-    name: "Tires",
-    note: "New & used. All sizes. Often in stock when nobody else has it.",
-  },
-  {
-    n: "02",
-    name: "Oil Change",
-    note: "Conventional, blend, full synthetic. In and out.",
-  },
-  {
-    n: "03",
-    name: "Brakes",
-    note: "Pads, rotors, calipers. Squeak, grind, soft pedal — bring it.",
-  },
-  {
-    n: "04",
-    name: "Diagnostics",
-    note: "Check-engine, electrical, weird noises. Honest read.",
-  },
-  {
-    n: "05",
-    name: "Alignment",
-    note: "Pulling left? Eating tires? Get it set right.",
-  },
-  {
-    n: "06",
-    name: "General Repair",
-    note: "Suspension, A/C, belts, batteries, the rest.",
-  },
+  { name: "Tires",          note: "New & used. All sizes. Often in stock when nobody else has it." },
+  { name: "Oil Change",     note: "Conventional, blend, full synthetic. In and out." },
+  { name: "Brakes",         note: "Pads, rotors, calipers. Squeak, grind, soft pedal — bring it." },
+  { name: "Diagnostics",    note: "Check-engine, electrical, weird noises. Honest read." },
+  { name: "Alignment",      note: "Pulling left? Eating tires? Get it set right." },
+  { name: "General Repair", note: "Suspension, A/C, belts, batteries, the rest." },
 ];
 
 const hours = [
@@ -230,7 +206,7 @@ export default function Page() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-12">
               <div>
-                <span className="label-tag">Sec. 01 / What We Do</span>
+                <span className="label-tag">What We Do</span>
                 <h2 className="mt-3 mega text-bone text-5xl sm:text-7xl lg:text-8xl">
                   Services
                 </h2>
@@ -245,7 +221,6 @@ export default function Page() {
               {services.map((s) => (
                 <div key={s.name} className="tile">
                   <div className="flex flex-col gap-3 w-full">
-                    <span className="tile-num tnum">{s.n} / 06</span>
                     <h3 className="font-display uppercase text-bone text-4xl sm:text-5xl leading-none tracking-tight">
                       {s.name}
                     </h3>
@@ -268,7 +243,7 @@ export default function Page() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
               <div className="lg:col-span-7">
-                <span className="label-tag">Sec. 02 / What We're Known For</span>
+                <span className="label-tag">What We're Known For</span>
                 <h2 className="mt-3 mega text-bone text-5xl sm:text-7xl lg:text-[7.5rem]">
                   <span className="block">Used Tires</span>
                   <span className="block text-hivis stencil-shadow">
@@ -357,7 +332,7 @@ export default function Page() {
         <section id="about" className="bg-asphalt-tex py-20 sm:py-28">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16">
             <div className="lg:col-span-5">
-              <span className="label-tag">Sec. 03 / The Shop</span>
+              <span className="label-tag">The Shop</span>
               <h2 className="mt-3 mega text-bone text-5xl sm:text-7xl lg:text-8xl">
                 <span className="block tnum">20+ Yrs</span>
                 <span className="block text-concrete">Under the</span>
@@ -427,8 +402,7 @@ export default function Page() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-2">
               <div>
-                <span className="label-tag">Sec. 04 / Receipts</span>
-                <h2 className="mt-3 mega text-bone text-5xl sm:text-7xl lg:text-8xl">
+                <h2 className="mega text-bone text-5xl sm:text-7xl lg:text-8xl">
                   Receipts.
                 </h2>
               </div>
@@ -465,10 +439,6 @@ export default function Page() {
                 </footer>
               </blockquote>
             </div>
-
-            <p className="mt-10 font-mono text-xs uppercase tracking-ultra text-concrete text-center">
-              ◤ “Carlos is a good dude.” — also a Google Review ◢
-            </p>
           </div>
         </section>
 
@@ -477,7 +447,7 @@ export default function Page() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6 mb-12">
               <div>
-                <span className="label-tag">Sec. 05 / Visit Us</span>
+                <span className="label-tag">Visit Us</span>
                 <h2 className="mt-3 mega text-bone text-5xl sm:text-7xl lg:text-8xl">
                   Come By.
                 </h2>
@@ -601,7 +571,7 @@ export default function Page() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 lg:gap-16">
             {/* Left — call to action */}
             <div className="lg:col-span-5">
-              <span className="label-tag">Sec. 06 / Get in Touch</span>
+              <span className="label-tag">Get in Touch</span>
               <h2 className="mt-3 mega text-bone text-5xl sm:text-7xl lg:text-8xl">
                 <span className="block">Or just</span>
                 <span className="block text-hivis stencil-shadow">Call Us.</span>

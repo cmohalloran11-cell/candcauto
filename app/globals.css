@@ -179,15 +179,6 @@ select:focus-visible {
   border-color: #FF6A00;
   background: #1A1A1A;
 }
-.tile:hover .tile-num { color: #FF6A00; }
-
-.tile-num {
-  font-family: "DM Mono", monospace;
-  font-size: 0.75rem;
-  color: #9A9A9A;
-  letter-spacing: 0.05em;
-  transition: color 150ms ease;
-}
 
 /* Field — bordered box, no rounded corners */
 .field {
